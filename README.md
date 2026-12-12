@@ -2,6 +2,12 @@
 
 Discord ve Roblox'un DNS ve SNI (DPI) engelini aşmak için Windows'ta çalışan yerel bir köprü. VPN değildir: trafik başka bir sunucuya gitmez, yalnızca kendi bilgisayarında çalışır.
 
+![Genel](docs/ekran/genel.jpg)
+
+| Servisler | Siteler | Ayarlar |
+|---|---|---|
+| ![Servisler](docs/ekran/servis.jpg) | ![Siteler](docs/ekran/site.jpg) | ![Ayarlar](docs/ekran/ayar.jpg) |
+
 ## Nasıl çalışır
 
 - **DNS:** Zehirlenmiş sistem DNS'i yerine adresleri DNS-over-HTTPS ile (1.1.1.1 / 8.8.8.8) çözer.

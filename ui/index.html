@@ -883,6 +883,9 @@ function setPage(p){
 }
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => setPage(b.dataset.p));
 addEventListener('keydown', e => { if (e.target.tagName === 'INPUT') return; const i = '123456'.indexOf(e.key); if (i >= 0 && booted) setPage(PAGES[i]); });
+// adresle doğrudan sayfa açma: /#ayar, /#site ...
+function hashPage(){ const p = location.hash.slice(1); if (PAGES.includes(p)) setPage(p); }
+addEventListener('hashchange', hashPage); setTimeout(hashPage, 0);
 addEventListener('resize', () => { placeTabKnob(); placeApp(); });
 
 /* services */

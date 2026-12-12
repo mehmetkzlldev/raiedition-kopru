@@ -733,7 +733,7 @@ SKIP_DOMAINS = {
     "google-analytics.com", "googletagmanager.com", "youtube.com", "ytimg.com", "apple.com", "icloud.com", "digicert.com",
     "letsencrypt.org", "lencr.org", "sectigo.com", "globalsign.com", "riotgames.com", "riotcdn.net", "pvp.net",
     "steampowered.com", "steamcommunity.com", "steamstatic.com", "spotify.com", "scdn.co", "spotifycdn.com", "nvidia.com",
-    "github.com", "githubusercontent.com", "anthropic.com", "claude.ai", "cloudflare.com", "cloudflare-dns.com",
+    "github.com", "githubusercontent.com", "cloudflare.com", "cloudflare-dns.com",
 }
 _SLD = {"com", "net", "org", "gov", "edu", "co", "gen", "web", "bel", "k12", "av", "dr", "biz", "info", "tv", "ac", "or", "ne"}
 
