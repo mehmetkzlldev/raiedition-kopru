@@ -1,0 +1,25 @@
+# kişisel ayarlar ve çalışma dosyaları
+ayarlar.json
+istatistik.json
+*.log
+*.log.*
+warp-yetki.*
+
+# yedekler
+*-yedek
+
+# derleme çıktıları (exe'ler GitHub Releases'ta)
+RaiEdition.exe
+_internal/
+paylasim/
+build/
+dist/
+*.spec
+panel/RaiPanel.exe
+panel/*.dll
+
+# büyük tasarım önizlemeleri (gömülü font içerir)
+ui/tasarim-onizleme-*.html
+
+__pycache__/
+*.pyc
